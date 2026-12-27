@@ -2,6 +2,8 @@
 
 Este recurso é opcional. Para as análises do celular basta instalar o APK.
 
+Para copiar o APK pelo cabo sem depuração USB, siga o [guia ilustrado de instalação](INSTALAR.md). Você conclui a instalação no celular. A instalação direta pela opção 1 do painel exige depuração USB autorizada.
+
 1. Instale o [ADB das ferramentas oficiais do Android](https://developer.android.com/tools/releases/platform-tools) no PATH ou na pasta padrão do Android SDK.
 2. Em [Releases](https://github.com/Bernarjc/RAMFit-Android/releases/latest), baixe RAMFit.apk, Painel.cmd e Painel.ps1 para a mesma pasta. Compare os hashes com SHA256SUMS.txt usando Get-FileHash no PowerShell. Se a política do Windows impedir a execução, não desative as proteções do computador.
 3. Conecte um único celular pelo perfil principal e autorize a depuração USB apenas nesse computador de confiança. Execute Painel.cmd e escolha a operação.

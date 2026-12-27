@@ -6,6 +6,10 @@
 
 Does your camera reload when you switch apps? RAMFit shows Android's current memory and thermal status, suggests lighter apps and explains what selected preinstalled packages do.
 
+**[Illustrated installation guide in Portuguese](INSTALAR.md)**
+
+RAMFit works offline without ads or registration. Android may ask to allow installations from your browser or file manager. Keep Play Protect on, stop if a threat is reported or installation is blocked, and revoke the source permission afterwards.
+
 **[Download the signed Android APK](https://github.com/Bernarjc/RAMFit-Android/releases/latest/download/RAMFit.apk)** · [Releases and checksums](https://github.com/Bernarjc/RAMFit-Android/releases)
 
 Android 12 or newer. The app and Windows panel are in Brazilian Portuguese. No root, ads or account required.

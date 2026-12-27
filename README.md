@@ -6,6 +6,10 @@
 
 Seu celular fecha a câmera quando você alterna entre aplicativos? O RAMFit ajuda a verificar a pressão de memória, encontrar versões mais leves e revisar apps que vieram de fábrica.
 
+**[Primeira instalação? Veja o guia ilustrado](INSTALAR.md)**
+
+O RAMFit funciona offline, sem anúncios ou cadastro. Ao abrir o APK fora da Play Store, o Android pode pedir autorização para instalar apps de uma “fonte desconhecida”. Mantenha o Play Protect ativo. Se autorizar a fonte, retire a permissão ao terminar. Se houver alerta de ameaça ou bloqueio, pare.
+
 **[Baixar RAMFit.apk](https://github.com/Bernarjc/RAMFit-Android/releases/latest/download/RAMFit.apk)** · [Ver demonstração da versão 1.4](https://github.com/Bernarjc/RAMFit-Android/releases/latest/download/RAMFit-vertical.mp4) · [Todas as versões](https://github.com/Bernarjc/RAMFit-Android/releases)
 
 Android 12 ou superior · Interface em português · Gratuito · Sem root, anúncios ou cadastro
