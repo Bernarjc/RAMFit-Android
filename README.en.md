@@ -12,7 +12,12 @@ Android 12 or newer. The app and Windows panel are in Brazilian Portuguese. No r
 
 <img src="docs/diario.png" width="30%" alt="Device status"> <img src="docs/leves.png" width="30%" alt="Lighter alternatives"> <img src="docs/fabrica.png" width="30%" alt="Preinstalled apps">
 
-Install the APK from the official release. If prompted, allow installation from that source temporarily. Revoke that permission afterwards. Keep Play Protect on.
+## RAMFit 2.0 Beta 2
+
+- **Apps → [Revisar espaço e permissões](ESPACO.md)** lists apps by size and checks sensitive permissions. Optional usage access lets you see storage estimates and filter by 30, 60 or 90 days since the last recorded use. Apps with unknown usage are listed separately.
+- **Dia a dia → [Revisar perfil equilibrado](PERFIL.md)** lets you review suggestions and protect selected apps. Applying the profile requires confirmation in the Windows panel.
+
+Install the APK over the previous version. If you use the Windows panel, update both panel files and keep your restore files. If prompted, allow installation from that source temporarily. Revoke that permission afterwards. Keep Play Protect on.
 
 - **Dia a dia** shows memory and thermal readings while the screen is open.
 - **Apps → Leves** checks a local catalog for alternatives to Facebook, Instagram, Maps and Google. Verify account access, notifications and drafts before removing an original app.

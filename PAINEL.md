@@ -7,7 +7,8 @@ Este recurso é opcional. Para as análises do celular basta instalar o APK.
 3. Conecte um único celular pelo perfil principal e autorize a depuração USB apenas nesse computador de confiança. Execute Painel.cmd e escolha a operação.
 4. A opção 1 instala ou atualiza o app. As opções 2 a 4 tratam dos jogos. A opção 5 solicita a compilação do app escolhido em Dia a dia. O Android pode aproveitar uma compilação existente.
 5. A opção 6 permite desativar ou reativar um componente de fábrica do catálogo. Confira o nome do pacote e a função antes de digitar SIM. Integrações e notificações podem parar. Preserve os arquivos locais de perfil para desfazer. Desinstalar o RAMFit não desfaz essas alterações.
-6. Ao terminar, revogue as autorizações de depuração USB e desligue a depuração e as opções do desenvolvedor. Não compartilhe os arquivos de perfil, que podem conter o identificador do dispositivo.
+6. A opção 7 mostra o [perfil equilibrado](PERFIL.md) e pede confirmação antes de aplicar. Restrições em segundo plano podem atrasar notificações. A opção 8 usa o registro salvo para desfazer os ajustes do perfil. A limpeza de cache exige confirmação separada e não pode ser desfeita.
+7. Ao terminar, revogue as autorizações de depuração USB e desligue a depuração e as opções do desenvolvedor. Não compartilhe os arquivos de perfil, que podem conter o identificador do dispositivo.
 
 ## Comparar um jogo
 

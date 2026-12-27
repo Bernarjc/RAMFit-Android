@@ -1,10 +1,14 @@
-# Privacidade do RAMFit 1.4
+# Privacidade do RAMFit 2.0 Beta 2
 
 O aplicativo não pede permissão de internet, não tem anúncios ou telemetria e não exige cadastro. Não envia a lista de apps ao desenvolvedor.
 
 ## No celular
 
 A análise local usa indicadores de memória, estado térmico, temperatura da bateria e informações dos aplicativos que o Android torna visíveis. A seleção da aba, do jogo, da escala e do app para compilação é guardada nas preferências locais. A análise não lê conversas, fotos ou senhas.
+
+Em **Revisar espaço e permissões**, o RAMFit consulta as permissões sensíveis dos apps visíveis. Se você autorizar o acesso especial às estatísticas de uso (PACKAGE_USAGE_STATS), a tela consulta os últimos 365 dias para identificar o último uso em primeiro plano e solicita ao Android o tamanho dos apps, dos dados e do cache. A disponibilidade dos registros varia. O RAMFit não salva nem envia esse histórico. Você pode revogar o acesso em **Gerenciar acesso ao uso** e continuar consultando permissões.
+
+O perfil equilibrado salva localmente as escolhas e exclusões. Para aplicar o plano, o painel consulta a seleção, a meta de espaço livre e o nível térmico. A revisão de espaço funciona sem o painel.
 
 A permissão REQUEST_DELETE_PACKAGES solicita ao Android a desinstalação de apps comuns. O Android pede confirmação. Desinstalar pode excluir dados locais do app escolhido.
 
