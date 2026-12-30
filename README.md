@@ -12,11 +12,15 @@ O RAMFit funciona offline, sem anúncios ou cadastro. Ao abrir o APK fora da Pla
 
 **[Baixar RAMFit.apk](https://github.com/Bernarjc/RAMFit-Android/releases/latest/download/RAMFit.apk)** · [Ver demonstração da versão 1.4](https://github.com/Bernarjc/RAMFit-Android/releases/latest/download/RAMFit-vertical.mp4) · [Todas as versões](https://github.com/Bernarjc/RAMFit-Android/releases)
 
-Android 12 ou superior · Interface em português · Gratuito · Sem root, anúncios ou cadastro
+Android 12 ou superior · Interface em português e inglês · Gratuito · Sem root, anúncios ou cadastro
 
 <img src="docs/diario.png" width="30%" alt="Memória disponível e estado térmico"> <img src="docs/leves.png" width="30%" alt="Alternativas leves"> <img src="docs/fabrica.png" width="30%" alt="Apps de fábrica">
 
-## Novidades do RAMFit 2.0 Beta 2
+## RAMFit 2.0 Beta 3
+
+O aplicativo acompanha o idioma do Android e usa português como padrão. No Android 13 ou superior, também é possível escolher o idioma do RAMFit nos ajustes do sistema. O painel para Windows continua em português.
+
+### Recursos adicionados na Beta 2
 
 - **Apps → [Revisar espaço e permissões](ESPACO.md)** mostra os maiores apps primeiro. Com o acesso ao uso, filtre por 30, 60 ou 90 dias sem abrir e confira o espaço estimado antes de decidir o que desinstalar. O histórico fica no celular.
 - **Dia a dia → [Revisar perfil equilibrado](PERFIL.md)** permite escolher quais ajustes aplicar e quais apps proteger. A aplicação pelo painel do Windows exige confirmação.

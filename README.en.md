@@ -12,11 +12,15 @@ RAMFit works offline without ads or registration. Android may ask to allow insta
 
 **[Download the signed Android APK](https://github.com/Bernarjc/RAMFit-Android/releases/latest/download/RAMFit.apk)** · [Releases and checksums](https://github.com/Bernarjc/RAMFit-Android/releases)
 
-Android 12 or newer. The app and Windows panel are in Brazilian Portuguese. No root, ads or account required.
+Android 12 or newer. The app is available in English and Brazilian Portuguese. No root, ads or account required.
 
 <img src="docs/diario.png" width="30%" alt="Device status"> <img src="docs/leves.png" width="30%" alt="Lighter alternatives"> <img src="docs/fabrica.png" width="30%" alt="Preinstalled apps">
 
-## RAMFit 2.0 Beta 2
+## RAMFit 2.0 Beta 3
+
+The app follows Android's language settings and defaults to Brazilian Portuguese. On Android 13 or newer, you can also choose a language for RAMFit in system settings. The optional Windows panel remains in Brazilian Portuguese.
+
+### Features introduced in Beta 2
 
 - **Apps → [Revisar espaço e permissões](ESPACO.md)** lists apps by size and checks sensitive permissions. Optional usage access lets you see storage estimates and filter by 30, 60 or 90 days since the last recorded use. Apps with unknown usage are listed separately.
 - **Dia a dia → [Revisar perfil equilibrado](PERFIL.md)** lets you review suggestions and protect selected apps. Applying the profile requires confirmation in the Windows panel.

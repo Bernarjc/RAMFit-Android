@@ -1,4 +1,4 @@
-# Privacidade do RAMFit 2.0 Beta 2
+# Privacidade do RAMFit 2.0 Beta 3
 
 O aplicativo não pede permissão de internet, não tem anúncios ou telemetria e não exige cadastro. Não envia a lista de apps ao desenvolvedor.
 
