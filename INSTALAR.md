@@ -29,7 +29,7 @@ Mesmo se tiver cancelado a instalação, abra **Configurações → Apps → Ace
 
 ## Preciso permitir acesso ao uso?
 
-É opcional. Em [Revisar espaço e permissões](ESPACO.md), o acesso permite consultar tamanhos e último uso. Você pode recusar e continuar vendo as permissões dos apps. Veja [como o RAMFit trata esses dados](PRIVACY.md).
+É opcional. Em [Revisar espaço](ESPACO.md), o acesso permite consultar tamanhos e último uso. Você pode recusar e continuar vendo as permissões dos apps. Veja [como o RAMFit trata esses dados](PRIVACY.md).
 
 ## Posso usar um cabo sem depuração USB?
 

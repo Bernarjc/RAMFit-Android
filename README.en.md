@@ -14,23 +14,26 @@ RAMFit works offline without ads or registration. Android may ask to allow insta
 
 Android 12 or newer. The app is available in English and Brazilian Portuguese. No root, ads or account required.
 
-<img src="docs/diario.png" width="30%" alt="Device status"> <img src="docs/leves.png" width="30%" alt="Lighter alternatives"> <img src="docs/fabrica.png" width="30%" alt="Preinstalled apps">
+<img src="docs/diario.png" width="30%" alt="Home screen with free memory, temperature and storage"> <img src="docs/assistente.png" width="30%" alt="Guided setup, one change at a time"> <img src="docs/claro.png" width="30%" alt="Home screen in the light theme">
 
-## RAMFit 2.0 Beta 3
+*Screenshots show the Portuguese interface. The app is also available in English.*
 
-The app follows Android's language settings and defaults to Brazilian Portuguese. On Android 13 or newer, you can also choose a language for RAMFit in system settings. The optional Windows panel remains in Brazilian Portuguese.
+## What's new in 2.1 Beta 1
 
-### Features introduced in Beta 2
+- **Optimize my phone.** A guide shows one change at a time, explains why and opens the right Android screen. When you return, RAMFit checks what it can and moves on. You can skip any step. No PC or developer mode needed.
+- **New look.** Light and dark themes that follow your system, bottom navigation and a free memory gauge.
+- **Motorola Demo** is now among the preinstalled app suggestions.
+- **Apply without a PC · being tested.** Under Advanced, people who already use [Shizuku](https://shizuku.rikka.app/) can apply and undo the [balanced profile](PERFIL.md) on the phone. It requires wireless debugging and is optional.
 
-- **Apps → [Revisar espaço e permissões](ESPACO.md)** lists apps by size and checks sensitive permissions. Optional usage access lets you see storage estimates and filter by 30, 60 or 90 days since the last recorded use. Apps with unknown usage are listed separately.
-- **Dia a dia → [Revisar perfil equilibrado](PERFIL.md)** lets you review suggestions and protect selected apps. Applying the profile requires confirmation in the Windows panel.
+The app follows Android's language settings. The optional Windows panel remains in Brazilian Portuguese.
 
 Install the APK over the previous version. If you use the Windows panel, update both panel files and keep your restore files. If prompted, allow installation from that source temporarily. Revoke that permission afterwards. Keep Play Protect on.
 
-- **Dia a dia** shows memory and thermal readings while the screen is open.
-- **Apps → Leves** checks a local catalog for alternatives to Facebook, Instagram, Maps and Google. Verify account access, notifications and drafts before removing an original app.
-- **Apps → De fábrica** helps you review selected factory apps. Actions depend on your device. Review one change at a time.
-- **Jogos** and advanced changes require the optional [Windows panel](PAINEL.md) and authorized USB debugging. Results vary. RAMFit cannot add physical RAM.
+- **Home** shows free memory, temperature and storage while the screen is open.
+- **Apps → Lite** checks a local catalog for alternatives to Facebook, Instagram, Maps and Google. Verify account access, notifications and drafts before removing an original app.
+- **Apps → Review storage** lists apps by size. With [optional usage access](ESPACO.md), filter by 30, 60 or 90 days without use.
+- **Apps → Preinstalled** helps you review selected factory apps. Actions depend on your device. Review one change at a time.
+- **Games** and some advanced changes require the optional [Windows panel](PAINEL.md) and authorized USB debugging. Results vary. RAMFit cannot add physical RAM.
 
 The app works locally. External services have their own privacy policies. [Privacy](PRIVACY.md) · [Report an issue](https://github.com/Bernarjc/RAMFit-Android/issues/new/choose)
 

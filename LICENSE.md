@@ -12,4 +12,6 @@ Os direitos sobre o programa, nome, ícone e materiais próprios permanecem com 
 
 A disponibilidade de recursos varia por aparelho e versão do Android. Não há garantia de aumento de desempenho. Antes de remover um app, salve dados locais e confirme que consegue entrar nas suas contas. Ficam preservados os direitos e as exceções estabelecidos pela legislação aplicável.
 
+O aplicativo inclui a Shizuku API 13.1.5, Copyright (c) 2021 RikkaW, sob a [licença MIT](https://github.com/RikkaApps/Shizuku-API/blob/master/LICENSE). O texto dessa licença acompanha o APK em assets/licenses.
+
 Contato para suporte e permissões — deskbuds.app@gmail.com

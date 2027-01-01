@@ -14,26 +14,29 @@ O RAMFit funciona offline, sem anúncios ou cadastro. Ao abrir o APK fora da Pla
 
 Android 12 ou superior · Interface em português e inglês · Gratuito · Sem root, anúncios ou cadastro
 
-<img src="docs/diario.png" width="30%" alt="Memória disponível e estado térmico"> <img src="docs/leves.png" width="30%" alt="Alternativas leves"> <img src="docs/fabrica.png" width="30%" alt="Apps de fábrica">
+<img src="docs/diario.png" width="30%" alt="Tela inicial com memória livre, temperatura e espaço"> <img src="docs/assistente.png" width="30%" alt="Assistente com um ajuste por vez"> <img src="docs/claro.png" width="30%" alt="Tela inicial no tema claro">
 
-## RAMFit 2.0 Beta 3
+## Novidades da 2.1 Beta 1
 
-O aplicativo acompanha o idioma do Android e usa português como padrão. No Android 13 ou superior, também é possível escolher o idioma do RAMFit nos ajustes do sistema. O painel para Windows continua em português.
+- **Otimizar meu celular.** Um assistente mostra um ajuste por vez, explica o motivo e abre a tela certa do Android. Ao voltar, o RAMFit confere o que for possível e segue para o próximo. Você pode pular qualquer item. Não precisa de computador nem de modo desenvolvedor.
+- **Novo visual.** Temas claro e escuro conforme o sistema, navegação na parte de baixo e um medidor de memória livre.
+- **Motorola Demo** entrou nas sugestões de apps de fábrica.
+- **Aplicar sem computador · em teste.** Em Avançado, quem já usa o [Shizuku](https://shizuku.rikka.app/) pode aplicar e desfazer o [perfil equilibrado](PERFIL.md) pelo próprio celular. Essa opção exige depuração sem fio e é opcional.
 
-### Recursos adicionados na Beta 2
+Para atualizar, instale o APK sobre a versão anterior. Se usar o painel do Windows, baixe também os dois arquivos novos e mantenha os registros de restauração.
 
-- **Apps → [Revisar espaço e permissões](ESPACO.md)** mostra os maiores apps primeiro. Com o acesso ao uso, filtre por 30, 60 ou 90 dias sem abrir e confira o espaço estimado antes de decidir o que desinstalar. O histórico fica no celular.
-- **Dia a dia → [Revisar perfil equilibrado](PERFIL.md)** permite escolher quais ajustes aplicar e quais apps proteger. A aplicação pelo painel do Windows exige confirmação.
+O aplicativo acompanha o idioma do Android, em português ou inglês. O painel para Windows continua em português.
 
-Para atualizar, instale o APK sobre a versão anterior. Se usar o painel, baixe também os dois arquivos novos e mantenha os registros de restauração.
+<img src="docs/leves.png" width="30%" alt="Alternativas leves"> <img src="docs/fabrica.png" width="30%" alt="Apps de fábrica"> <img src="docs/sobre.png" width="30%" alt="Sobre o RAMFit">
 
 ## Como começar
 
-1. Abra esta página no celular e baixe o APK oficial acima. Não precisa de computador ou modo desenvolvedor para usar as abas Dia a dia e Apps.
+1. Abra esta página no celular e baixe o APK oficial acima. Não precisa de computador ou modo desenvolvedor para usar o assistente e a aba Apps.
 2. Toque no arquivo em Downloads e confira o nome RAMFit. Se o Android pedir, permita a instalação por essa fonte apenas durante a instalação. Depois, retire essa permissão. Mantenha o Play Protect ativo.
-3. Em **Dia a dia**, veja como o Android avalia a memória naquele instante. Apps em cache podem abrir mais rápido. Não é preciso fechar tudo.
+3. Em **Início**, veja a memória livre naquele instante e toque em **Começar** para revisar os ajustes sugeridos. Não é preciso fechar todos os apps.
 4. Em **Apps → Leves**, veja sugestões para Facebook, Instagram, Google e Maps. A disponibilidade varia pela Play Store. Teste a nova versão, as notificações e o acesso à conta. Salve rascunhos e downloads antes de remover a antiga.
-5. Em **Apps → De fábrica**, veja o efeito de desativar cada item do catálogo. Os botões disponíveis dependem do fabricante. Faça uma mudança por vez e teste. Para desfazer, procure **Ativar** nos ajustes do app.
+5. Em **Apps → Revisar espaço**, veja os maiores apps e filtre por 30, 60 ou 90 dias sem uso, com [acesso opcional às estatísticas](ESPACO.md).
+6. Em **Apps → De fábrica**, veja o efeito de desativar cada item do catálogo. Os botões disponíveis dependem do fabricante. Faça uma mudança por vez e teste. Para desfazer, procure **Ativar** nos ajustes do app.
 
 O RAMFit não aumenta a RAM física. O catálogo usa aplicativos visíveis ao Android e não mede o consumo de cada um. Não há garantia de ganho de velocidade ou FPS.
 

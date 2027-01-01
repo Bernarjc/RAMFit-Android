@@ -41,7 +41,8 @@ li{padding-left:7px;margin-bottom:14px;font-size:16px}
 li::marker,b{color:white;font-weight:650}
 li::marker{color:var(--mint)}
 footer{padding:36px 0}
-@media(max-width:820px){
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,250px));justify-content:center;gap:28px;margin:48px 0}.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:26px}
+@media(max-width:820px){.shots{grid-template-columns:repeat(3,72%);justify-content:start;gap:16px;overflow-x:auto;margin:28px 0}
 .hero,#instalar,.cards{grid-template-columns:1fr;gap:32px}
 .cards{gap:14px}
 section,.hero{padding:48px 0}
